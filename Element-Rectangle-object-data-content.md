@@ -1,0 +1,14 @@
+# Element Rectangle object data content
+- "name" : a unique name, like id ??? is it required
+- "drawFunction": function that will be used to draw it since there may be many different type of shapes, when ever an element is created it has the name of the function that will draw it on canvas.
+- "type" : element type "rectangle",        
+- "id" : 2,
+-  "x"  : on screen
+-  "y" : on screen
+- x%age : location as per %ages and not pixals.
+- y%age : location as per %ages and not pixals.
+- xgrid : location on grid
+- ygrid : location on grid
+- "width": 80,
+- "height" : 20,
+- "color" : "#FF0000"    
